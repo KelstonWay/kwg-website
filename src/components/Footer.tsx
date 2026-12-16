@@ -1,5 +1,12 @@
 import { Link } from 'react-router-dom'
-import { CONTACT_EMAIL, CONTACT_MAILTO, CONTACT_PHONE, CONTACT_PHONE_HREF } from '../lib/site'
+import {
+  ADDRESS_LINE_1,
+  ADDRESS_LINE_2,
+  CONTACT_EMAIL,
+  CONTACT_MAILTO,
+  CONTACT_PHONE,
+  CONTACT_PHONE_HREF,
+} from '../lib/site'
 
 export default function Footer() {
   return (
@@ -95,9 +102,12 @@ export default function Footer() {
             <a href={CONTACT_PHONE_HREF} className="transition-colors hover:text-primary">
               {CONTACT_PHONE}
             </a>
-            <br />
-            <span className="mt-2 block">Waco, Texas area</span>
           </p>
+          <address className="mt-2 text-left font-body-md text-base not-italic text-stone-600 md:text-right">
+            {ADDRESS_LINE_1}
+            <br />
+            {ADDRESS_LINE_2}
+          </address>
         </div>
       </div>
       <div className="mt-20 border-t border-stone-200/50 pt-8 text-center">

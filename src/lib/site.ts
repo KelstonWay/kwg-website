@@ -8,3 +8,6 @@ export const CONTACT_EMAIL = 'orders@kelstonway.com'
 export const CONTACT_PHONE = '(859) 377-0173'
 export const CONTACT_PHONE_HREF = 'tel:+18593770173'
 export const CONTACT_MAILTO = `mailto:${CONTACT_EMAIL}`
+// Samuel 2026-12-16: publish the street address in the footer.
+export const ADDRESS_LINE_1 = '1263 FM 185'
+export const ADDRESS_LINE_2 = 'Oglesby, TX 76561'
