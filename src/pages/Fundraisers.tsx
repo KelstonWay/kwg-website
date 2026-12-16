@@ -25,13 +25,13 @@ export default function Fundraisers() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <span className="mb-4 block font-label-caps text-label-caps text-secondary">
-          FUNDRAISERS · WACO AREA
+          FUNDRAISERS · OGLESBY, TEXAS
         </span>
         <h1 className="mb-4 font-['Newsreader'] text-3xl text-on-surface md:text-headline-xl">
           Flower fundraisers for <em className="font-normal italic text-primary">schools</em>
         </h1>
         <p className="mb-16 max-w-2xl font-body-lg text-on-surface-variant">
-          Fresh flowers, grown in the Waco, Texas area, delivered to your school.
+          Fresh flowers, grown in Oglesby, Texas, delivered to your school.
         </p>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">

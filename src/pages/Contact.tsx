@@ -140,7 +140,7 @@ export default function Contact() {
               location_on
             </span>
             <p className="mb-1 font-label-caps text-label-caps text-on-surface-variant">LOCATION</p>
-            <p className="font-body-md text-on-surface">Waco, Texas area</p>
+            <p className="font-body-md text-on-surface">1263 FM 185, Oglesby, TX 76561</p>
           </div>
         </div>
       </div>

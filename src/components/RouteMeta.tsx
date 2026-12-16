@@ -9,7 +9,7 @@ import { useLocation } from 'react-router-dom'
 const DEFAULT_META = {
   title: 'Kelston Way Greenhouse — Wholesale Plant Grower in Central Texas',
   description:
-    'Kelston Way is a family-owned wholesale greenhouse in the Waco, Texas area, growing annuals, perennials, and seasonal color.',
+    'Kelston Way is a family-owned wholesale greenhouse in Oglesby, Texas, growing annuals, perennials, and seasonal color.',
 }
 
 // Exact paths first, then prefixes for the routes that carry an :id.
@@ -18,20 +18,20 @@ const EXACT: Record<string, { title: string; description: string }> = {
   '/availability': {
     title: 'Current Wholesale Availability — Kelston Way Greenhouse',
     description:
-      "This week's wholesale availability from Kelston Way Greenhouse in the Waco, Texas area, with annuals, perennials, and seasonal color.",
+      "This week's wholesale availability from Kelston Way Greenhouse in Oglesby, Texas, with annuals, perennials, and seasonal color.",
   },
   '/fundraisers': {
     title: 'Fundraisers | Kelston Way Greenhouse',
     description:
-      'Flower fundraisers for schools. Fresh flowers, grown in the Waco, Texas area, delivered to your school.',
+      'Flower fundraisers for schools. Fresh flowers, grown in Oglesby, Texas, delivered to your school.',
   },
   '/team': {
-    title: 'Meet the Team — Kelston Way Greenhouse | Wholesale Grower, Waco, Texas Area',
+    title: 'Meet the Team — Kelston Way Greenhouse | Wholesale Grower, Oglesby, Texas',
     description:
-      'Meet the family behind Kelston Way Greenhouse, a family-owned wholesale greenhouse in the Waco, Texas area.',
+      'Meet the family behind Kelston Way Greenhouse, a family-owned wholesale greenhouse in Oglesby, Texas.',
   },
   '/contact': {
-    title: 'Contact — Kelston Way Greenhouse | Wholesale Grower, Waco, Texas Area',
+    title: 'Contact — Kelston Way Greenhouse | Wholesale Grower, Oglesby, Texas',
     description:
       'Contact the Kelston Way Greenhouse team about wholesale availability, orders, standing orders, or growing programs.',
   },
